@@ -24,7 +24,7 @@ const { config, pageNum } = sample;
 
 // Samples render against the NFL book so bookId-driven renderers (Teams) have
 // real data to show. The TOC sample uses fixture entries instead of the book's.
-const bookId = 'nfl';
+const bookId = sample.bookId ?? 'nfl';
 
 const entry = pageTypeRegistry[config.type];
 const registryContext = { bookId, tocEntries: SAMPLE_TOC_ENTRIES };
@@ -60,7 +60,7 @@ const fillsHeight = config.type !== 'toc';
   showSiteChrome={false}
 >
   <div class:list={[
-    "relative bg-white rounded-lg shadow-lg p-8 px-24 pt-2 max-w-4xl mx-auto print:bg-transparent print:shadow-none print:p-0 print:pt-0 print:max-w-none print:m-0 print:pb-0 print:rounded-none",
+    "relative bg-white rounded-lg shadow-lg p-8 px-4 sm:px-24 pt-2 max-w-4xl mx-auto print:bg-transparent print:shadow-none print:p-0 print:pt-0 print:max-w-none print:m-0 print:pb-0 print:rounded-none",
     fillsHeight && "w-full flex-1 flex flex-col"
   ]}>
     <div class:list={["prose prose-lg max-w-none", fillsHeight && "w-full flex-1 flex flex-col"]}>
