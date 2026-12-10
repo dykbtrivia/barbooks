@@ -204,6 +204,8 @@ The sync pipeline is split across four files, each with one job:
 - **title is longer than 55 characters** (`TITLE_MAX_CHARS`). That's the most that fits two header lines at full size. `PageHeaderScorecard` prints longer titles smaller as a fallback, but shorten them in Excel.
 - **description just restates the title.** A description should only add what the title doesn't say, such as `Since 1966.` or `Full PPR scoring.`, or be left blank.
 
+**League-name check** (`leagueNameLint.ts`, run by `sync-pages`) flags 🚫 any reader-visible text that names a league: `NFL`, `NBA`, `MLB` and the rest in `LEAGUE_NAMES`. That covers titles, descriptions, text-page content, clues, matchup labels, bracket clue styles and badges. Answer-key URLs are ignored. Questions should say "of all time" or "the most recent 10 seasons" instead (DYKB-28). The count is printed on its own line at the end of the sync so it isn't lost among the header warnings.
+
 **Matchup Items sheet** (columns A–D):
 | Column | Field | Notes |
 |--------|-------|-------|

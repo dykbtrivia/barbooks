@@ -18,18 +18,22 @@ import { buildOrderedPages } from './buildBookPages.js';
 import { generatePageConfigSource } from './pageConfigCodegen.js';
 import { BOOKS } from './excelSheetHeaders.js';
 import { lintPageHeaders } from './headerLint.js';
+import { lintLeagueNames } from './leagueNameLint.js';
 import type { PageConfig } from './excelSyncTypes.js';
 
 const OUT_PATH = path.join('src', 'utils', 'pageConfig.ts');
 
 const bookResults: { id: string; pages: PageConfig[] }[] = [];
 let totalWarnings = 0;
+let totalLeagueWarnings = 0;
 
 for (const book of BOOKS) {
   const built = buildOrderedPages(book);
   if (!built) continue;
 
-  totalWarnings += built.warnings + lintPageHeaders(built.pages, book.id);
+  const leagueWarnings = lintLeagueNames(built.pages, book.id);
+  totalLeagueWarnings += leagueWarnings;
+  totalWarnings += built.warnings + lintPageHeaders(built.pages, book.id) + leagueWarnings;
   bookResults.push({ id: book.id, pages: built.pages });
   console.log(`✅  Generated ${built.pages.length} pages for [${book.id}]`);
 }
@@ -43,6 +47,10 @@ if (outDir && !fs.existsSync(outDir)) {
 
 fs.writeFileSync(OUT_PATH, output, 'utf8');
 
+// Called out separately so it isn't lost among the header-lint warnings.
+if (totalLeagueWarnings > 0) {
+  console.warn(`🚫  ${totalLeagueWarnings} field(s) name a league (marked 🚫 above) — reword them in Excel.`);
+}
 if (totalWarnings > 0) {
   console.warn(`⚠️   ${totalWarnings} warning(s) above — review before committing.`);
 }
