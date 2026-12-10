@@ -46,8 +46,8 @@ cd ../worker && npx wrangler kv bulk put --namespace-id <id> kv-seed.json
 | `list` | Numbered fill-in-the-blank items with optional clues (year, rank, etc.) | "Name the last 25 Super Bowl MVPs" |
 | `matchup` | Head-to-head comparisons with a center label | "Score: 49ers 38 vs Chiefs 35" |
 | `teams` | One-item-per-team layout | Per-team trivia grid |
-| `bracket` | Playoff-bracket layout, clue style driven by `itemsNote`/column G | Fill-in-the-bracket pages |
-| `toc` | Auto-built table of contents, grouped by category/subcategory | Book's front-matter TOC page |
+| `bracket` | Playoff-bracket layout, clue style driven by `itemsNote` (# Items / Clue Style) | Fill-in-the-bracket pages |
+| `toc` | Auto-built table of contents, grouped by category | Book's front-matter TOC page |
 | `text` | Plain paragraph content | Intro pages, rules, etc. |
 | `title` | KDP title page — front matter, always page 1 | Book title/subtitle/author |
 | `copyright` | KDP copyright/legal page — always page 2 (back of title) | ©, trademark disclaimer, ISBN |
@@ -141,8 +141,9 @@ barbooks/
 │   │           ├── excelToJson.ts       # Sync entrypoint: orchestrates parse → order → codegen
 │   │           ├── excelParser.ts       # Raw Excel rows → PageConfig objects
 │   │           ├── excelSyncTypes.ts    # Shared types for the sync pipeline
-│   │           ├── pageOrder.ts         # Category/subcategory ordering + final answerKeyUrl assignment
+│   │           ├── pageOrder.ts         # Category ordering + final answerKeyUrl assignment
 │   │           ├── pageConfigCodegen.ts # PageConfig[] → pageConfig.ts source text
+│   │           ├── excelSheetHeaders.ts # BOOKS list + reads the Pages sheet by header name
 │   │           ├── samplePages.ts       # Fixtures for the /samples gallery (one per page type)
 │   │           ├── bookMetadata.ts      # Per-book KDP metadata (title/author/ISBN/©, linkVersion) for front/back matter + QR links
 │   │           ├── answerLinks.ts       # QR answer URL + KV key building, frozen-version check
@@ -168,27 +169,30 @@ Workflow for updating pages:
 The sync pipeline is split across four files, each with one job:
 - **`excelToJson.ts`** — orchestration only. Reads each book's Excel file per the `BOOKS` array, then calls the three files below in order and writes the result to `pageConfig.ts`.
 - **`excelParser.ts`** — turns raw Excel rows (Pages + Matchup Items) into `PageConfig` objects. No file I/O, no ordering decisions.
-- **`pageOrder.ts`** — decides final physical page order (grouped by category, then subcategory, per `CATEGORY_ORDER`/`SUBCATEGORY_ORDER`) and stamps each page's final `answerKeyUrl` to match, since the URL is derived from final position. To change how a book is organized, edit those two arrays here.
+- **`pageOrder.ts`** — decides final physical page order (grouped by category per `CATEGORY_ORDER`, keeping Excel row order within each category) and stamps each page's final `answerKeyUrl` to match, since the URL is derived from final position. To change how a book is organized, edit `CATEGORY_ORDER` here or reorder rows in Excel.
 - **`pageConfigCodegen.ts`** — pure text generation: ordered `PageConfig[]` → the `pageConfig.ts` source string.
 
 `excelSyncTypes.ts` holds the types shared across this pipeline — it mirrors the `PageConfiguration` union in `pageTypes.ts` but only carries the fields the sync side itself produces/consumes; the two are maintained by hand in parallel.
 
 #### Excel Sheet Schema
 
-**Pages sheet** (columns A–K):
-| Column | Field | Notes |
+**Pages sheet** — columns are read **by header text, not position** (`excelSheetHeaders.ts`), so they can be reordered, and a column a book doesn't use (the NBA sheet has no Category/Tags/Difficulty) can be left out. The header row is found by its `Page #` cell; matching ignores case, spaces and punctuation. Current NFL layout (A–N):
+| Header | Field | Notes |
 |--------|-------|-------|
-| A | pageNum | 1-based page number |
-| B | type | `list`, `matchup`, or `text` |
-| C | title | Page heading |
-| D | description | Subtitle or, for `text` pages, the full content |
-| E | itemsNote | Item count/clue style (list pages only) |
-| F | columns | Grid column count (list pages only — matchup pages are always single-column) |
-| G | answerKeyUrl | URL for the answer key QR code |
-| H | actionNote | Optional badge content (HTML allowed) |
-| I | notePosition | `left` or `right` |
-| J | noteRotation | Degrees of badge rotation |
-| K | noteIcon | Emoji icon for the badge |
+| Page # | pageNum | Row label only — final page numbers come from `pageOrder.ts`. Required. |
+| Type | type | `list`, `matchup`, `teams`, `bracket`, `toc`, `text` (case-insensitive). `scramble` rows are skipped with a warning until DYKB-38. Required. |
+| Title | title | Page heading. Required. |
+| Description | description | Subtitle or, for `text` pages, the full content |
+| Category | category | Drives book order and the TOC (see `CATEGORY_ORDER`) |
+| Tags | tags | Comma-separated multiselect for finding/filtering questions on the site (page-picker tag filter). Not printed. Warns on values missing from the **DropdownOptions** sheet's Tags column. Older `Sub Category` headers are read as Tags. |
+| Difficulty | difficulty | `Easy`, `Medium` or `Hard` |
+| # Items / Clue Style | itemsNote | Item count/clue style (list pages); bracket clue style |
+| Columns | columns | Grid column count (list pages only — matchup pages are always single-column) |
+| Answer Key URL | answerKeyUrl | Real answer destination — feeds KV via `seed-kv`, not the QR (see above) |
+| Action Note | actionNote | Optional badge content (HTML allowed) |
+| Note Position | notePosition | `left` or `right` |
+| Note Rotation | noteRotation | Degrees of badge rotation |
+| Note Icon | noteIcon | Emoji icon for the badge |
 
 `itemsNote` patterns recognised by the parser:
 - `"25 items – clues are years descending from 2024"` → auto-generates year array

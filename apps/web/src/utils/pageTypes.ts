@@ -33,7 +33,7 @@ export interface ListPageConfig {
   title: string;
   description?: string;
   category?: string;
-  subcategory?: string;
+  tags?: string[];
   difficulty?: PageDifficulty;
   items: ListItem[];
   columns?: number;
@@ -63,7 +63,7 @@ export interface MatchupPageConfig {
   title: string;
   description?: string;
   category?: string;
-  subcategory?: string;
+  tags?: string[];
   difficulty?: PageDifficulty;
   items: MatchupItem[];
   showInstructions?: boolean;
@@ -77,7 +77,7 @@ export interface TeamsPageConfig {
   title: string;
   description?: string;
   category?: string;
-  subcategory?: string;
+  tags?: string[];
   difficulty?: PageDifficulty;
   answerKeyUrl?: string;
   actionContent?: ActionContent;
@@ -88,7 +88,7 @@ export interface BracketPageConfig {
   title: string;
   description?: string;
   category?: string;
-  subcategory?: string;
+  tags?: string[];
   difficulty?: PageDifficulty;
   /** Raw column G value: "{prefix}: team1, team2, ..." or "...AFC teams... / ...NFC teams..." */
   clueStyle: string;

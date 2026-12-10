@@ -6,6 +6,7 @@ export interface PageSummary {
   type: string;
   category: string;
   difficulty: string;
+  tags: string[];
 }
 
 export function buildPagesSummary(pages: PageConfiguration[]): PageSummary[] {
@@ -15,5 +16,6 @@ export function buildPagesSummary(pages: PageConfiguration[]): PageSummary[] {
     type: page.type,
     category: ('category' in page && page.category) ? page.category : '',
     difficulty: ('difficulty' in page && page.difficulty) ? page.difficulty : '',
+    tags: ('tags' in page && page.tags) ? page.tags : [],
   }));
 }

@@ -21,7 +21,8 @@ export interface ListPage {
   title:         string;
   description:   string;
   category?:     string;
-  subcategory?:  string;
+  /** Multiselect labels for finding and filtering questions (Tags column). */
+  tags?:         string[];
   difficulty?:   PageDifficulty;
   items:         { clue: string | number }[];
   columns:       number;
@@ -43,7 +44,8 @@ export interface MatchupPage {
   title:         string;
   description:   string;
   category?:     string;
-  subcategory?:  string;
+  /** Multiselect labels for finding and filtering questions (Tags column). */
+  tags?:         string[];
   difficulty?:   PageDifficulty;
   items:         MatchupItem[];
   answerKeyUrl:  string;
@@ -69,7 +71,8 @@ export interface TeamsPage {
   title:         string;
   description:   string;
   category?:     string;
-  subcategory?:  string;
+  /** Multiselect labels for finding and filtering questions (Tags column). */
+  tags?:         string[];
   difficulty?:   PageDifficulty;
   answerKeyUrl:  string;
   realAnswerUrl?: string;
@@ -81,7 +84,8 @@ export interface BracketPage {
   title:         string;
   description:   string;
   category?:     string;
-  subcategory?:  string;
+  /** Multiselect labels for finding and filtering questions (Tags column). */
+  tags?:         string[];
   difficulty?:   PageDifficulty;
   /** Raw column G value passed straight through to the component */
   clueStyle:     string;
