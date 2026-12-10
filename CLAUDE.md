@@ -127,7 +127,7 @@ barbooks/
 │   │       │   └── PageFooter.astro     # Print-only footer with QR code
 │   │       ├── layouts/Layout.astro     # Root HTML template
 │   │       ├── pages/
-│   │       │   ├── index.astro          # Redirects to /nfl/1/
+│   │       │   ├── index.astro          # Marketing landing page (how to play, FAQ)
 │   │       │   ├── [book]/[page].astro  # Dynamic route: generates pages for all books
 │   │       │   ├── samples/index.astro     # Dev gallery: every page type at once
 │   │       │   ├── samples/[sample].astro  # One sample page, real render path
