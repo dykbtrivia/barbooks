@@ -97,15 +97,15 @@
   },
   {
     "key": "nfl:1:29",
-    "value": "{\"url\":\"https://www.espn.com/nfl/history/leaders\",\"label\":\"NFL All-Time Touchdown Leaders\",\"category\":\"All-Time\"}"
+    "value": "{\"url\":\"https://www.espn.com/nfl/history/leaders\",\"label\":\"All-Time Touchdown Leaders\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:30",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_career.htm\",\"label\":\"Top 20 NFL Career Rushing Leaders\",\"category\":\"All-Time\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_career.htm\",\"label\":\"Top 20 Career Rushing Leaders\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:31",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_career.htm\",\"label\":\"Top 20 NFL Career Receiving Yards Leaders\",\"category\":\"All-Time\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_career.htm\",\"label\":\"Top 20 Career Receiving Yards Leaders\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:32",
@@ -321,7 +321,7 @@
   },
   {
     "key": "nfl:1:85",
-    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/earnings-career\",\"label\":\"NFL Career Earnings Leaders\",\"category\":\"All-Time\"}"
+    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/earnings-career\",\"label\":\"Career Earnings Leaders\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:86",
@@ -341,23 +341,23 @@
   },
   {
     "key": "nfl:1:90",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-nfl-mvp-award.htm\",\"label\":\"NFL MVP Challenge\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-nfl-mvp-award.htm\",\"label\":\"MVP Challenge\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:91",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-player-of-the-year.htm\",\"label\":\"NFL Defensive Player of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-player-of-the-year.htm\",\"label\":\"Defensive Player of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:92",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-offensive-rookie-of-the-year-award.htm\",\"label\":\"NFL Offensive Rookie of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-offensive-rookie-of-the-year-award.htm\",\"label\":\"Offensive Rookie of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:93",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-rookie-of-the-year-award.htm\",\"label\":\"NFL Defensive Rookie of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-rookie-of-the-year-award.htm\",\"label\":\"Defensive Rookie of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:94",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-comeback-player-award.htm\",\"label\":\"NFL Comeback Player of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-comeback-player-award.htm\",\"label\":\"Comeback Player of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:95",
@@ -365,15 +365,15 @@
   },
   {
     "key": "nfl:1:96",
-    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/qb/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 QBs by AAV (2025)\",\"category\":\"Contracts\"}"
+    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/qb/sort/contract_average\",\"label\":\"Money Kings: Top 5 QBs by AAV (2025)\",\"category\":\"Contracts\"}"
   },
   {
     "key": "nfl:1:97",
-    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/wr/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 WRs by AAV (2025)\",\"category\":\"Contracts\"}"
+    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/wr/sort/contract_average\",\"label\":\"Money Kings: Top 5 WRs by AAV (2025)\",\"category\":\"Contracts\"}"
   },
   {
     "key": "nfl:1:98",
-    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/rb/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 RBs by AAV (2025)\",\"category\":\"Contracts\"}"
+    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/rb/sort/contract_average\",\"label\":\"Money Kings: Top 5 RBs by AAV (2025)\",\"category\":\"Contracts\"}"
   },
   {
     "key": "nfl:1:99",
@@ -733,11 +733,11 @@
   },
   {
     "key": "nfl:1:188",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_single_season.htm\",\"label\":\"Top 20 Single Season NFL Rushing Records\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_single_season.htm\",\"label\":\"Top 20 Single Season Rushing Records\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:189",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_single_season.htm\",\"label\":\"Top 20 Single Season NFL Receiving Yards Records\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_single_season.htm\",\"label\":\"Top 20 Single Season Receiving Yards Records\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:190",
@@ -781,6 +781,6 @@
   },
   {
     "key": "nba:1:4",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/List_of_NBA_franchise_career_scoring_leaders\",\"label\":\"NBA — Franchise Leaders: All-Time Scoring (30 Teams)\",\"category\":\"General\"}"
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/List_of_NBA_franchise_career_scoring_leaders\",\"label\":\"Franchise Leaders: All-Time Scoring (30 Teams)\",\"category\":\"General\"}"
   }
 ]
