@@ -12,6 +12,7 @@ const { currentPage = 1, bookId = 'nfl', pages = [] } = Astro.props as Props;
 const uniqueTypes = [...new Set(pages.map(p => p.type))].sort();
 const uniqueCategories = [...new Set(pages.map(p => p.category).filter(Boolean))].sort();
 const difficultyOrder = ['Easy', 'Medium', 'Hard'];
+const uniqueTags = [...new Set(pages.flatMap(p => p.tags))].sort((a, b) => a.localeCompare(b));
 const uniqueDifficulties = [...new Set(pages.map(p => p.difficulty).filter(Boolean))].sort((a, b) => difficultyOrder.indexOf(a) - difficultyOrder.indexOf(b));
 ---
 
@@ -99,13 +100,36 @@ const uniqueDifficulties = [...new Set(pages.map(p => p.difficulty).filter(Boole
         </select>
       )}
 
+      <!-- Tag filter: pick several, shows pages with any of them -->
+      {uniqueTags.length > 0 && (
+        <details id="tag-filter" class="relative">
+          <summary
+            id="tag-filter-label"
+            class="list-none px-2 py-1.5 text-sm text-ink bg-cream font-mono cursor-pointer select-none"
+          >All Tags ▾</summary>
+          <div class="absolute z-20 mt-1 left-0 w-56 max-h-80 overflow-y-auto bg-cream text-ink shadow-lg border border-ink/20 p-2 flex flex-col gap-1">
+            <button
+              id="tag-filter-clear"
+              type="button"
+              class="self-start text-xs font-mono uppercase underline mb-1"
+            >Clear</button>
+            {uniqueTags.map(tag => (
+              <label class="flex items-center gap-2 text-sm font-mono cursor-pointer">
+                <input type="checkbox" value={tag} class="tag-filter-option" />
+                {tag}
+              </label>
+            ))}
+          </div>
+        </details>
+      )}
+
       <!-- Pages dropdown -->
       <select
         id="page-select"
         class="flex-1 min-w-0 px-2 py-1.5 text-sm text-ink bg-cream font-mono cursor-pointer"
       >
         {pages.map(p => (
-          <option value={p.pageNum} data-type={p.type} data-category={p.category} data-difficulty={p.difficulty} selected={p.pageNum === currentPage}>
+          <option value={p.pageNum} data-type={p.type} data-category={p.category} data-difficulty={p.difficulty} data-tags={JSON.stringify(p.tags)} selected={p.pageNum === currentPage}>
             {p.pageNum}. {p.label}
           </option>
         ))}
@@ -134,12 +158,29 @@ const uniqueDifficulties = [...new Set(pages.map(p => p.difficulty).filter(Boole
   const categoryFilter = document.getElementById('category-filter');
   const difficultyFilter = document.getElementById('difficulty-filter');
   const pageSelect = document.getElementById('page-select');
+  const tagFilter = document.getElementById('tag-filter');
+  const tagFilterLabel = document.getElementById('tag-filter-label');
+  const tagOptions = Array.from(document.querySelectorAll('.tag-filter-option'));
+
+  function selectedTags() {
+    return tagOptions.filter(o => o.checked).map(o => o.value);
+  }
+
+  function updateTagLabel() {
+    if (!tagFilterLabel) return;
+    const tags = selectedTags();
+    tagFilterLabel.textContent =
+      tags.length === 0 ? 'All Tags ▾' :
+      tags.length === 1 ? `${tags[0]} ▾` :
+      `${tags.length} Tags ▾`;
+  }
 
   function getFilterParams() {
     const params = new URLSearchParams();
     if (typeFilter?.value) params.set('type', typeFilter.value);
     if (categoryFilter?.value) params.set('category', categoryFilter.value);
     if (difficultyFilter?.value) params.set('difficulty', difficultyFilter.value);
+    selectedTags().forEach(tag => params.append('tag', tag));
     return params;
   }
 
@@ -154,17 +195,23 @@ const uniqueDifficulties = [...new Set(pages.map(p => p.difficulty).filter(Boole
     if (typeFilter && params.has('type')) typeFilter.value = params.get('type');
     if (categoryFilter && params.has('category')) categoryFilter.value = params.get('category');
     if (difficultyFilter && params.has('difficulty')) difficultyFilter.value = params.get('difficulty');
+    const tags = new Set(params.getAll('tag'));
+    tagOptions.forEach(o => { o.checked = tags.has(o.value); });
+    updateTagLabel();
   }
 
   function applyFilters(navigate = false) {
     const selectedType = typeFilter ? typeFilter.value : '';
     const selectedCategory = categoryFilter ? categoryFilter.value : '';
     const selectedDifficulty = difficultyFilter ? difficultyFilter.value : '';
+    const tags = selectedTags();
     Array.from(pageSelect.options).forEach(opt => {
       const typeMatch = !selectedType || opt.dataset.type === selectedType;
       const catMatch = !selectedCategory || opt.dataset.category === selectedCategory;
       const diffMatch = !selectedDifficulty || opt.dataset.difficulty === selectedDifficulty;
-      opt.hidden = !(typeMatch && catMatch && diffMatch);
+      const pageTags = JSON.parse(opt.dataset.tags || '[]');
+      const tagMatch = tags.length === 0 || tags.some(t => pageTags.includes(t));
+      opt.hidden = !(typeMatch && catMatch && diffMatch && tagMatch);
     });
     if (navigate && pageSelect.selectedOptions[0]?.hidden) {
       const first = Array.from(pageSelect.options).find(o => !o.hidden);
@@ -179,6 +226,24 @@ const uniqueDifficulties = [...new Set(pages.map(p => p.difficulty).filter(Boole
     typeFilter?.addEventListener('change', () => applyFilters(true));
     categoryFilter?.addEventListener('change', () => applyFilters(true));
     difficultyFilter?.addEventListener('change', () => applyFilters(true));
+
+    // Tag changes only re-filter the list while the panel is open, so several
+    // tags can be picked in one go; navigation happens once it closes.
+    tagOptions.forEach(o => o.addEventListener('change', () => {
+      updateTagLabel();
+      applyFilters(false);
+    }));
+    document.getElementById('tag-filter-clear')?.addEventListener('click', () => {
+      tagOptions.forEach(o => { o.checked = false; });
+      updateTagLabel();
+      applyFilters(false);
+    });
+    tagFilter?.addEventListener('toggle', () => {
+      if (!tagFilter.open) applyFilters(true);
+    });
+    document.addEventListener('click', e => {
+      if (tagFilter?.open && !tagFilter.contains(e.target)) tagFilter.open = false;
+    });
 
     pageSelect.addEventListener('change', () => {
       const pageNum = pageSelect.value;

@@ -58,13 +58,13 @@ function serializeMatchupItems(items: MatchupItem[]): string {
   return `[\n${lines.join('\n')}\n]`;
 }
 
-// category/subcategory/difficulty are serialized identically for every
+// category/tags/difficulty are serialized identically for every
 // content page type — shared here so each branch only differs in its own
 // type-specific line(s).
-function serializeCategorization(page: { category?: string; subcategory?: string; difficulty?: PageDifficulty }): string[] {
+function serializeCategorization(page: { category?: string; tags?: string[]; difficulty?: PageDifficulty }): string[] {
   const lines: string[] = [];
   if (page.category)    lines.push(`  category: ${JSON.stringify(page.category)},`);
-  if (page.subcategory) lines.push(`  subcategory: ${JSON.stringify(page.subcategory)},`);
+  if (page.tags?.length) lines.push(`  tags: ${JSON.stringify(page.tags)},`);
   if (page.difficulty)  lines.push(`  difficulty: '${page.difficulty}',`);
   return lines;
 }

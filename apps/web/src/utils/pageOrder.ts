@@ -2,19 +2,20 @@
  * pageOrder.ts
  *
  * Decides the final physical order of a book's pages — grouped by category,
- * then subcategory within it — and stamps each page's final answerKeyUrl to
+ * keeping Excel row order within each category — and stamps each page's final answerKeyUrl to
  * match, since the URL is derived from final page position. These are one
  * fact (position decides the URL), so they're one function: callers never
  * need to know URL-fixup is a separate concern from ordering.
  *
- * To change how a book is organized, edit CATEGORY_ORDER / SUBCATEGORY_ORDER
- * below.
+ * To change how a book is organized, edit CATEGORY_ORDER below, or reorder
+ * rows within a category in the Excel sheet. (Smarter ordering within a
+ * category is being explored in DYKB-54.)
  */
 
 import type { PageConfig } from './excelSyncTypes.js';
 import { answerKeyUrl, QUESTION_TYPES } from './answerLinks.js';
 
-// Controls the order categories/subcategories are sorted into during sync —
+// Controls the order categories are sorted into during sync —
 // edit these lists to change how the book (and its TOC) is organized.
 // Anything not listed here falls back to alphabetical, placed after every
 // name that IS listed.
@@ -24,14 +25,10 @@ export const CATEGORY_ORDER: string[] = [
   'Contracts',
   'Fantasy',
   'Other',
+  'Players',
   'Playoffs',
   'Recent',
   'Single-Season',
-];
-
-export const SUBCATEGORY_ORDER: string[] = [
-  'Bracket',
-  'Matchups',
 ];
 
 const CONTENT_TYPES = QUESTION_TYPES;
@@ -61,8 +58,8 @@ function makeOrderComparator(order: string[]) {
 }
 
 // Reorders parsed pages so the book's physical layout matches what the TOC
-// promises: grouped by category, then subcategory within it, per
-// CATEGORY_ORDER/SUBCATEGORY_ORDER above. Book front matter is pinned to the
+// promises: grouped by category per CATEGORY_ORDER above, keeping Excel row
+// order within each category. Book front matter is pinned to the
 // very front in FRONT_MATTER_ORDER (title page on page 1, a right-facing
 // page; copyright on page 2, its back), followed by `toc` pages. Back matter
 // (`about`) is pinned to the very end. `text`/`custom` pages aren't sorted independently — each stays
@@ -100,7 +97,6 @@ export function reorderPages(pages: PageConfig[], bookId: string): PageConfig[] 
     ordered = [...frontMatter, ...tocPages, ...rest, ...backMatter]; // no content pages — nothing to sort
   } else {
     const compareCategory = makeOrderComparator(CATEGORY_ORDER);
-    const compareSubcategory = makeOrderComparator(SUBCATEGORY_ORDER);
 
     groups.sort((a, b) => {
       const catCmp = compareCategory(
@@ -108,12 +104,6 @@ export function reorderPages(pages: PageConfig[], bookId: string): PageConfig[] 
         'category' in b.anchor ? b.anchor.category : undefined,
       );
       if (catCmp !== 0) return catCmp;
-
-      const subCmp = compareSubcategory(
-        'subcategory' in a.anchor ? a.anchor.subcategory : undefined,
-        'subcategory' in b.anchor ? b.anchor.subcategory : undefined,
-      );
-      if (subCmp !== 0) return subCmp;
 
       return a.originalIndex - b.originalIndex; // stable fallback
     });

@@ -1,111 +1,111 @@
 [
   {
     "key": "nfl:1:5",
-    "value": "{\"url\":\"https://www.espn.com/nfl/history/leaders\",\"label\":\"NFL All-Time Touchdown Leaders\",\"category\":\"All-Time\"}"
-  },
-  {
-    "key": "nfl:1:6",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_career.htm\",\"label\":\"Top 20 NFL Career Rushing Leaders\",\"category\":\"All-Time\"}"
-  },
-  {
-    "key": "nfl:1:7",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_career.htm\",\"label\":\"Top 20 NFL Career Receiving Yards Leaders\",\"category\":\"All-Time\"}"
-  },
-  {
-    "key": "nfl:1:8",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-nfc-east-by-player\",\"label\":\"NFC East — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:9",
+    "key": "nfl:1:6",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-nfc-east-by-player\",\"label\":\"NFC East — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:10",
+    "key": "nfl:1:7",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-nfc-east-by-player\",\"label\":\"NFC East — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:11",
+    "key": "nfl:1:8",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-nfc-north-by-player\",\"label\":\"NFC North — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:12",
+    "key": "nfl:1:9",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-nfc-north-by-player\",\"label\":\"NFC North — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:13",
+    "key": "nfl:1:10",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-nfc-north-by-player\",\"label\":\"NFC North — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:14",
+    "key": "nfl:1:11",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-nfc-south-by-player\",\"label\":\"NFC South — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:15",
+    "key": "nfl:1:12",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-nfc-south-by-player\",\"label\":\"NFC South — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:16",
+    "key": "nfl:1:13",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-nfc-south-by-player\",\"label\":\"NFC South — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:17",
+    "key": "nfl:1:14",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-nfc-west-by-player\",\"label\":\"NFC West — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:18",
+    "key": "nfl:1:15",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-nfc-west-by-player\",\"label\":\"NFC West — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:19",
+    "key": "nfl:1:16",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-nfc-west-by-player\",\"label\":\"NFC West — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:20",
+    "key": "nfl:1:17",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-afc-east-by-player\",\"label\":\"AFC East — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:21",
+    "key": "nfl:1:18",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-afc-east-by-player\",\"label\":\"AFC East — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:22",
+    "key": "nfl:1:19",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-afc-east-by-player\",\"label\":\"AFC East — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:23",
+    "key": "nfl:1:20",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-afc-north-by-player\",\"label\":\"AFC North — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:24",
+    "key": "nfl:1:21",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-afc-north-by-player\",\"label\":\"AFC North — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:25",
+    "key": "nfl:1:22",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-afc-north-by-player\",\"label\":\"AFC North — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:26",
+    "key": "nfl:1:23",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-afc-south-by-player\",\"label\":\"AFC South — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:27",
+    "key": "nfl:1:24",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-afc-south-by-player\",\"label\":\"AFC South — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:28",
+    "key": "nfl:1:25",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-afc-south-by-player\",\"label\":\"AFC South — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:29",
+    "key": "nfl:1:26",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-afc-west-by-player\",\"label\":\"AFC West — Top 10 Career Passing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:30",
+    "key": "nfl:1:27",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-afc-west-by-player\",\"label\":\"AFC West — Top 10 Career Rushing Yards (By Player)\",\"category\":\"All-Time\"}"
   },
   {
-    "key": "nfl:1:31",
+    "key": "nfl:1:28",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-afc-west-by-player\",\"label\":\"AFC West — Top 10 Career Receiving Yards (By Player)\",\"category\":\"All-Time\"}"
+  },
+  {
+    "key": "nfl:1:29",
+    "value": "{\"url\":\"https://www.espn.com/nfl/history/leaders\",\"label\":\"NFL All-Time Touchdown Leaders\",\"category\":\"All-Time\"}"
+  },
+  {
+    "key": "nfl:1:30",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_career.htm\",\"label\":\"Top 20 NFL Career Rushing Leaders\",\"category\":\"All-Time\"}"
+  },
+  {
+    "key": "nfl:1:31",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_career.htm\",\"label\":\"Top 20 NFL Career Receiving Yards Leaders\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:32",
@@ -325,442 +325,458 @@
   },
   {
     "key": "nfl:1:86",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-nfl-mvp-award.htm\",\"label\":\"NFL MVP Challenge\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/teams/index.htm\",\"label\":\"Name Each Team’s All-Time Passing Yards Leader\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:87",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-player-of-the-year.htm\",\"label\":\"NFL Defensive Player of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/teams/index.htm\",\"label\":\"Name Each Team’s All-Time Rushing Yards Leader\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:88",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-offensive-rookie-of-the-year-award.htm\",\"label\":\"NFL Offensive Rookie of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/teams/index.htm\",\"label\":\"Name Each Team’s All-Time Receiving Yards Leader\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:89",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-rookie-of-the-year-award.htm\",\"label\":\"NFL Defensive Rookie of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/super-bowl/standings.htm\",\"label\":\"List the Number of Super Bowls Each Franchise has won\",\"category\":\"All-Time\"}"
   },
   {
     "key": "nfl:1:90",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-comeback-player-award.htm\",\"label\":\"NFL Comeback Player of the Year\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-nfl-mvp-award.htm\",\"label\":\"NFL MVP Challenge\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:91",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/super-bowl-mvp-award.htm\",\"label\":\"Last 10 Super Bowl MVPs\",\"category\":\"Awards\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-player-of-the-year.htm\",\"label\":\"NFL Defensive Player of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:92",
-    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/qb/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 QBs by AAV (2025)\",\"category\":\"Contracts\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-offensive-rookie-of-the-year-award.htm\",\"label\":\"NFL Offensive Rookie of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:93",
-    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/wr/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 WRs by AAV (2025)\",\"category\":\"Contracts\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-defensive-rookie-of-the-year-award.htm\",\"label\":\"NFL Defensive Rookie of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:94",
-    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/rb/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 RBs by AAV (2025)\",\"category\":\"Contracts\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/ap-comeback-player-award.htm\",\"label\":\"NFL Comeback Player of the Year\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:95",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-quarterbacks-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 QBs (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/awards/super-bowl-mvp-award.htm\",\"label\":\"Last 10 Super Bowl MVPs\",\"category\":\"Awards\"}"
   },
   {
     "key": "nfl:1:96",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-runningbacks-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 RBs (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/qb/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 QBs by AAV (2025)\",\"category\":\"Contracts\"}"
   },
   {
     "key": "nfl:1:97",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-wide-receivers-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 WRs (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/wr/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 WRs by AAV (2025)\",\"category\":\"Contracts\"}"
   },
   {
     "key": "nfl:1:98",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-wide-tight-ends-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 TEs (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.spotrac.com/nfl/rankings/player/_/year/2025/position/rb/sort/contract_average\",\"label\":\"NFL Money Kings: Top 5 RBs by AAV (2025)\",\"category\":\"Contracts\"}"
   },
   {
     "key": "nfl:1:99",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-rookies-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 Rookie Scorers (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/years/2024/fantasy.htm#fantasy::27\",\"label\":\"2024 Fantasy Football Top 10 (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:100",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/top-fantasy-scorers-in-a-single-season\",\"label\":\"All-Time Fantasy Football Top 10 Seasons (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-quarterbacks-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 QBs (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:101",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+qb\",\"label\":\"All-Time Fantasy Football Top 10 QB Seasons (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-runningbacks-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 RBs (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:102",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+rb\",\"label\":\"All-Time Fantasy Football Top 10 RB Seasons (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-wide-receivers-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 WRs (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:103",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+wr\",\"label\":\"All-Time Fantasy Football Top 10 WR Seasons (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-wide-tight-ends-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 TEs (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:104",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+te\",\"label\":\"All-Time Fantasy Football Top 10 TE Seasons (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/fantasy-ppr-leaders-rookies-last-season\",\"label\":\"Most Recent Season Fantasy Football Top 10 Rookie Scorers (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:105",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+rookie\",\"label\":\"All-Time Fantasy Football Top 10 Rookie Seasons (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/top-fantasy-scorers-in-a-single-season\",\"label\":\"All-Time Fantasy Football Top 10 Seasons (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:106",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+game+last+season+top+10\",\"label\":\"Most Recent Season — Top 10 Most Fantasy Points in a Single Game (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+qb\",\"label\":\"All-Time Fantasy Football Top 10 QB Seasons (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:107",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+game+since+1966+top+10\",\"label\":\"Super Bowl Era — Top 10 Most Fantasy Points in a Single Game (PPR)\",\"category\":\"Fantasy\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+rb\",\"label\":\"All-Time Fantasy Football Top 10 RB Seasons (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:108",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/years/2024/fantasy.htm#fantasy::27\",\"label\":\"2024 Fantasy Football Top 10 (PPR)\",\"category\":\"Other\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+wr\",\"label\":\"All-Time Fantasy Football Top 10 WR Seasons (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:109",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2010%E2%80%9311_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+te\",\"label\":\"All-Time Fantasy Football Top 10 TE Seasons (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:110",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2024%E2%80%9325_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+season%2C+all-time%2C+rookie\",\"label\":\"All-Time Fantasy Football Top 10 Rookie Seasons (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:111",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2012%E2%80%9313_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+game+last+season+top+10\",\"label\":\"Most Recent Season — Top 10 Most Fantasy Points in a Single Game (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:112",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2007%E2%80%9308_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+ppr+points+in+a+single+game+since+1966+top+10\",\"label\":\"Super Bowl Era — Top 10 Most Fantasy Points in a Single Game (PPR)\",\"category\":\"Fantasy\"}"
   },
   {
     "key": "nfl:1:113",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2005%E2%80%9306_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:114",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2000%E2%80%9301_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:115",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/1991%E2%80%9392_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:116",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/1998%E2%80%9399_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:117",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2002%E2%80%9303_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:118",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2009%E2%80%9310_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:119",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2021%E2%80%9322_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:120",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2025%E2%80%9326_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:121",
-    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2018%E2%80%9319_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
-  },
-  {
-    "key": "nfl:1:122",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/last-10-afc-championship-games\",\"label\":\"Last 10 AFC Championship Games\",\"category\":\"Playoffs\"}"
   },
   {
-    "key": "nfl:1:123",
+    "key": "nfl:1:114",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/last-10-nfc-championship-games\",\"label\":\"Last 10 NFC Championship Games\",\"category\":\"Playoffs\"}"
   },
   {
-    "key": "nfl:1:124",
+    "key": "nfl:1:115",
     "value": "{\"url\":\"https://www.pro-football-reference.com/super-bowl/\",\"label\":\"Super Bowl Matchups by Score\",\"category\":\"Playoffs\"}"
   },
   {
+    "key": "nfl:1:116",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2010%E2%80%9311_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:117",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2024%E2%80%9325_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:118",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2012%E2%80%9313_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:119",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2007%E2%80%9308_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:120",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2005%E2%80%9306_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:121",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2000%E2%80%9301_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:122",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/1991%E2%80%9392_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:123",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/1998%E2%80%9399_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
+    "key": "nfl:1:124",
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2002%E2%80%9303_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
+  },
+  {
     "key": "nfl:1:125",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-east-players-in-the-last-10-seasons\",\"label\":\"NFC East — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2009%E2%80%9310_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
   },
   {
     "key": "nfl:1:126",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-east-players-in-the-last-10-seasons\",\"label\":\"NFC East — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2021%E2%80%9322_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
   },
   {
     "key": "nfl:1:127",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-east-players-in-the-last-10-seasons\",\"label\":\"NFC East — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2025%E2%80%9326_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
   },
   {
     "key": "nfl:1:128",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-north-players-in-the-last-10-seasons\",\"label\":\"NFC North — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://en.wikipedia.org/wiki/2018%E2%80%9319_NFL_playoffs#Bracket\",\"label\":\"Guess the Season — Playoff Bracket\",\"category\":\"Playoffs\"}"
   },
   {
     "key": "nfl:1:129",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-north-players-in-the-last-10-seasons\",\"label\":\"NFC North — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-east-players-in-the-last-10-seasons\",\"label\":\"NFC East — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:130",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-north-players-in-the-last-10-seasons\",\"label\":\"NFC North — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-east-players-in-the-last-10-seasons\",\"label\":\"NFC East — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:131",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-south-players-in-the-last-10-seasons\",\"label\":\"NFC South — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-east-players-in-the-last-10-seasons\",\"label\":\"NFC East — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:132",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-south-players-in-the-last-10-seasons\",\"label\":\"NFC South — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-north-players-in-the-last-10-seasons\",\"label\":\"NFC North — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:133",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-south-players-in-the-last-10-seasons\",\"label\":\"NFC South — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-north-players-in-the-last-10-seasons\",\"label\":\"NFC North — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:134",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-west-players-in-the-last-10-seasons\",\"label\":\"NFC West — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-north-players-in-the-last-10-seasons\",\"label\":\"NFC North — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:135",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-west-players-in-the-last-10-seasons\",\"label\":\"NFC West — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-south-players-in-the-last-10-seasons\",\"label\":\"NFC South — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:136",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-west-players-in-the-last-10-seasons\",\"label\":\"NFC West — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-south-players-in-the-last-10-seasons\",\"label\":\"NFC South — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:137",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-east-players-in-the-last-10-seasons\",\"label\":\"AFC East — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-south-players-in-the-last-10-seasons\",\"label\":\"NFC South — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:138",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-east-players-in-the-last-10-seasons\",\"label\":\"AFC East — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-nfc-west-players-in-the-last-10-seasons\",\"label\":\"NFC West — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:139",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-east-players-in-the-last-10-seasons\",\"label\":\"AFC East — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-nfc-west-players-in-the-last-10-seasons\",\"label\":\"NFC West — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:140",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-north-players-in-the-last-10-seasons\",\"label\":\"AFC North — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-nfc-west-players-in-the-last-10-seasons\",\"label\":\"NFC West — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:141",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-north-players-in-the-last-10-seasons\",\"label\":\"AFC North — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-east-players-in-the-last-10-seasons\",\"label\":\"AFC East — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:142",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-north-players-in-the-last-10-seasons\",\"label\":\"AFC North — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-east-players-in-the-last-10-seasons\",\"label\":\"AFC East — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:143",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-south-players-in-the-last-10-seasons\",\"label\":\"AFC South — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-east-players-in-the-last-10-seasons\",\"label\":\"AFC East — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:144",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-south-players-in-the-last-10-seasons\",\"label\":\"AFC South — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-north-players-in-the-last-10-seasons\",\"label\":\"AFC North — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:145",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-south-players-in-the-last-10-seasons\",\"label\":\"AFC South — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-north-players-in-the-last-10-seasons\",\"label\":\"AFC North — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:146",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-west-players-in-the-last-10-seasons\",\"label\":\"AFC West — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-north-players-in-the-last-10-seasons\",\"label\":\"AFC North — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:147",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-west-players-in-the-last-10-seasons\",\"label\":\"AFC West — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-south-players-in-the-last-10-seasons\",\"label\":\"AFC South — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:148",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-west-players-in-the-last-10-seasons\",\"label\":\"AFC West — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-south-players-in-the-last-10-seasons\",\"label\":\"AFC South — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:149",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-regular-season-sacks-over-the-last-10-seasons\",\"label\":\"Top 10 Sacks (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-south-players-in-the-last-10-seasons\",\"label\":\"AFC South — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:150",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-interceptions-last-10-years\",\"label\":\"Top 10 Interceptions (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-passing-yards-by-afc-west-players-in-the-last-10-seasons\",\"label\":\"AFC West — Top 10 Passing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:151",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-forced-fumbles-in-last-10-years\",\"label\":\"Top 10 Forced Fumbles (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-yards-by-afc-west-players-in-the-last-10-seasons\",\"label\":\"AFC West — Top 10 Rushing Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:152",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-tackles-in-the-last-10-seasons\",\"label\":\"Top 10 Tackles (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-yards-by-afc-west-players-in-the-last-10-seasons\",\"label\":\"AFC West — Top 10 Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:153",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/last-ten-superbowl-winners\",\"label\":\"Last 10 Super Bowl Winners\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-regular-season-sacks-over-the-last-10-seasons\",\"label\":\"Top 10 Sacks (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:154",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/who-has-the-most-passing-tds-in-the-last-10-seasons\",\"label\":\"Last 10 Seasons: Most Passing TDs\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-interceptions-last-10-years\",\"label\":\"Top 10 Interceptions (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:155",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-tds-by-a-player-in-the-last-10-seasons\",\"label\":\"Last 10 Seasons: Most Rushing TDs\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-forced-fumbles-in-last-10-years\",\"label\":\"Top 10 Forced Fumbles (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:156",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-tds-in-the-last-10-seasons\",\"label\":\"Last 10 Seasons: Most Receiving TDs\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-tackles-in-the-last-10-seasons\",\"label\":\"Top 10 Tackles (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:157",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+receiving+yards+by+a+running+back+in+the+last+10+seasons\",\"label\":\"Top 10 RB Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:158",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/A/AlleJo02/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Josh Allen\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:159",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/J/JackLa00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Lamar Jackson\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:160",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/B/BurrJo01/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Joe Burrow\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:161",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/H/HerbJu00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Justin Herbert\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:162",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/P/PresDa01/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Dak Prescott\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:163",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/H/HurtJa00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Jalen Hurts\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:164",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/L/LawrTr00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Trevor Lawrence\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:165",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/P/PurdBr00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Brock Purdy\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:166",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/S/StroC.00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by C.J. Stroud\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:167",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/L/LoveJo03/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Jordan Love\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:168",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/players/M/MayfBa00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Baker Mayfield\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:169",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-points-by-an-nfl-team-last-season\",\"label\":\"Most Recent Season — Top 10 Teams by Points Scored\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:170",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-points-allowed-last-season\",\"label\":\"Most Recent Season — Top 10 Teams by Points Allowed\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:171",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+passing+yards+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Passing Yards\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:172",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+rushing+yards+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Rushing Yards\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:173",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+receiving+yards+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Receiving Yards\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:174",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+total+touchdowns+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Total TDs\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:175",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+points+scored+by+a+team+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Teams by Points Scored\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:176",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+playoff+wins+by+team+in+the+last+10+seasons\",\"label\":\"Last 10 Postseasons — Top 10 Teams by Playoff Wins\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:177",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+playoff+wins+by+a+quarterback+in+the+last+10+seasons\",\"label\":\"Last 10 Postseasons — Top 10 QBs by Playoff Wins\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:178",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/players-with-the-most-receiving-yards-last-season\",\"label\":\"Players with the most receiving yards last season\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:179",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/players-with-the-most-rushing-yards-last-season\",\"label\":\"Players with the most rushing yards last season\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:180",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/players-with-the-most-passing-yards-last-season\",\"label\":\"Players with the most passing yards last season\",\"category\":\"Recent\"}"
-  },
-  {
-    "key": "nfl:1:181",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-scrimmage-yards-last-10-seasons\",\"label\":\"Top 10 Scrimmage Yard Leaders (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
+    "key": "nfl:1:158",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/last-ten-superbowl-winners\",\"label\":\"Last 10 Super Bowl Winners\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:159",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/who-has-the-most-passing-tds-in-the-last-10-seasons\",\"label\":\"Last 10 Seasons: Most Passing TDs\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:160",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-tds-by-a-player-in-the-last-10-seasons\",\"label\":\"Last 10 Seasons: Most Rushing TDs\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:161",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-tds-in-the-last-10-seasons\",\"label\":\"Last 10 Seasons: Most Receiving TDs\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:162",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+receiving+yards+by+a+running+back+in+the+last+10+seasons\",\"label\":\"Top 10 RB Receiving Yards (Last 10 Seasons)\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:163",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/A/AlleJo02/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Josh Allen\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:164",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/J/JackLa00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Lamar Jackson\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:165",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/B/BurrJo01/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Joe Burrow\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:166",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/H/HerbJu00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Justin Herbert\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:167",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/P/PresDa01/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Dak Prescott\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:168",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/H/HurtJa00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Jalen Hurts\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:169",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/L/LawrTr00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Trevor Lawrence\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:170",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/P/PurdBr00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Brock Purdy\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:171",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/S/StroC.00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by C.J. Stroud\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:172",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/L/LoveJo03/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Jordan Love\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:173",
+    "value": "{\"url\":\"https://www.pro-football-reference.com/players/M/MayfBa00/touchdowns/passing\",\"label\":\"Top 10 players with the most receiving touchdowns thrown by Baker Mayfield\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:174",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-points-by-an-nfl-team-last-season\",\"label\":\"Most Recent Season — Top 10 Teams by Points Scored\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:175",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-points-allowed-last-season\",\"label\":\"Most Recent Season — Top 10 Teams by Points Allowed\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:176",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+passing+yards+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Passing Yards\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:177",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+rushing+yards+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Rushing Yards\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:178",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+receiving+yards+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Receiving Yards\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:179",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+total+touchdowns+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Players by Total TDs\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:180",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+points+scored+by+a+team+in+the+playoffs+last+season\",\"label\":\"Most Recent Postseason — Top 10 Teams by Points Scored\",\"category\":\"Recent\"}"
+  },
+  {
+    "key": "nfl:1:181",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+playoff+wins+by+team+in+the+last+10+seasons\",\"label\":\"Last 10 Postseasons — Top 10 Teams by Playoff Wins\",\"category\":\"Recent\"}"
+  },
+  {
     "key": "nfl:1:182",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/least-wins-by-team-last-10-seasons\",\"label\":\"Teams with the Least Wins (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask?q=most+playoff+wins+by+a+quarterback+in+the+last+10+seasons\",\"label\":\"Last 10 Postseasons — Top 10 QBs by Playoff Wins\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:183",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-wins-by-team-last-10-seasons\",\"label\":\"Teams with the Most Wins (Last 10 Seasons)\",\"category\":\"Recent\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/players-with-the-most-receiving-yards-last-season\",\"label\":\"Players with the most receiving yards last season\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:184",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_single_season.htm\",\"label\":\"Top 20 Single Season NFL Rushing Records\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/players-with-the-most-rushing-yards-last-season\",\"label\":\"Players with the most rushing yards last season\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:185",
-    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_single_season.htm\",\"label\":\"Top 20 Single Season NFL Receiving Yards Records\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/players-with-the-most-passing-yards-last-season\",\"label\":\"Players with the most passing yards last season\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:186",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-touchdown-passes-in-a-single-season\",\"label\":\"Top 10 Single-Season Passing TDs\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/least-wins-by-team-last-10-seasons\",\"label\":\"Teams with the Least Wins (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:187",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-touchdowns-in-a-single-season\",\"label\":\"Top 10 Single-Season Rushing TDs\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-wins-by-team-last-10-seasons\",\"label\":\"Teams with the Most Wins (Last 10 Seasons)\",\"category\":\"Recent\"}"
   },
   {
     "key": "nfl:1:188",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-touchdowns-single-season-nfl-history\",\"label\":\"Top 10 Single-Season Receiving TDs\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rush_yds_single_season.htm\",\"label\":\"Top 20 Single Season NFL Rushing Records\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:189",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-yards-from-scrimmage-in-a-season-in-nfl-history\",\"label\":\"Top 10 Single-Season Scrimmage Yards\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.pro-football-reference.com/leaders/rec_yds_single_season.htm\",\"label\":\"Top 20 Single Season NFL Receiving Yards Records\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:190",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receptions-in-an-nfl-season-player\",\"label\":\"Top 10 Single-Season Receptions\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-touchdown-passes-in-a-single-season\",\"label\":\"Top 10 Single-Season Passing TDs\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:191",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/nfl-most-rushing-yards-in-a-season-for-a-qb\",\"label\":\"Top 10 Single-Season QB Rushing Yards\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-rushing-touchdowns-in-a-single-season\",\"label\":\"Top 10 Single-Season Rushing TDs\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:192",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-sacks-by-player-in-a-single-season\",\"label\":\"Top 10 Single-Season Sacks\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receiving-touchdowns-single-season-nfl-history\",\"label\":\"Top 10 Single-Season Receiving TDs\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:193",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-interceptions-in-a-nfl-season-by-a-player\",\"label\":\"Top 10 Single-Season Interceptions (Player)\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-yards-from-scrimmage-in-a-season-in-nfl-history\",\"label\":\"Top 10 Single-Season Scrimmage Yards\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:194",
-    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-sacks-by-a-team-in-one-season\",\"label\":\"Top 10 Single-Season Team Sacks\",\"category\":\"Single-Season\"}"
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-receptions-in-an-nfl-season-player\",\"label\":\"Top 10 Single-Season Receptions\",\"category\":\"Single-Season\"}"
   },
   {
     "key": "nfl:1:195",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/nfl-most-rushing-yards-in-a-season-for-a-qb\",\"label\":\"Top 10 Single-Season QB Rushing Yards\",\"category\":\"Single-Season\"}"
+  },
+  {
+    "key": "nfl:1:196",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-sacks-by-player-in-a-single-season\",\"label\":\"Top 10 Single-Season Sacks\",\"category\":\"Single-Season\"}"
+  },
+  {
+    "key": "nfl:1:197",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-interceptions-in-a-nfl-season-by-a-player\",\"label\":\"Top 10 Single-Season Interceptions (Player)\",\"category\":\"Single-Season\"}"
+  },
+  {
+    "key": "nfl:1:198",
+    "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-sacks-by-a-team-in-one-season\",\"label\":\"Top 10 Single-Season Team Sacks\",\"category\":\"Single-Season\"}"
+  },
+  {
+    "key": "nfl:1:199",
     "value": "{\"url\":\"https://www.statmuse.com/nfl/ask/most-points-scored-by-a-nfl-team-in-a-season\",\"label\":\"Top 10 Single-Season Team Points Scored\",\"category\":\"Single-Season\"}"
   },
   {

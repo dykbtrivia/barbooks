@@ -19,12 +19,12 @@ import { parseBookPages } from './excelParser.js';
 import { reorderPages } from './pageOrder.js';
 import { HOW_TO_PLAY_HTML } from './howToPlayContent.js';
 import { assertLinksUnchanged } from './answerLinks.js';
+import { readAllowedTags, readPagesSheet } from './excelSheetHeaders.js';
 import type { PageConfig } from './excelSyncTypes.js';
 
 export interface BookSource {
   id: string;
   file: string;
-  pagesHeader: string[];
 }
 
 export interface BuiltBook {
@@ -53,11 +53,7 @@ export function buildOrderedPages(book: BookSource): BuiltBook | null {
     return null;
   }
 
-  const pagesRaw: any[] = XLSX.utils.sheet_to_json(pagesSheet, {
-    header: book.pagesHeader,
-    range: 4,
-    defval: '',
-  });
+  const pagesRaw = readPagesSheet(pagesSheet, book.file);
 
   const matchupSheet = workbook.Sheets['Matchup Items'];
   let matchupRaw: any[] = [];
@@ -71,7 +67,7 @@ export function buildOrderedPages(book: BookSource): BuiltBook | null {
     console.warn(`⚠️  Could not find "Matchup Items" in ${book.file}.`);
   }
 
-  const { pages, warnings } = parseBookPages(pagesRaw, matchupRaw, book.id);
+  const { pages, warnings } = parseBookPages(pagesRaw, matchupRaw, book.id, readAllowedTags(workbook));
 
   // Every book gets the same synthesized front/back matter rather than
   // authoring it per-book in Excel: title + copyright pages (content from
