@@ -148,6 +148,7 @@ barbooks/
 │   │           ├── bookMetadata.ts      # Per-book KDP metadata (title/author/ISBN/©, linkVersion) for front/back matter + QR links
 │   │           ├── answerLinks.ts       # QR answer URL + KV key building, frozen-version check
 │   │           ├── tocBuilder.ts        # Builds TOC entries from ordered pages
+│   │           ├── teamsData.ts         # Conference → division → teams per book, for Teams pages
 │   │           └── pagesSummary.ts      # Builds the page list used by SiteHeader's page picker
 │   └── worker/
 │       ├── src/index.ts                 # QR redirect handler (KV lookup)
@@ -293,7 +294,7 @@ Single source of truth for "what does this page type need to render": which comp
 | `TocSidePanel.astro` | On-screen side panel for jumping between categories/pages. |
 | `page-types/List.astro` | Renders quiz items as `{clue} : _____` in a configurable grid. |
 | `page-types/Matchup.astro` | Renders matchup items as `_____ {centerText} _____` cards with optional context label. |
-| `page-types/Teams.astro` | One-item-per-team layout, keyed off `bookId`. |
+| `page-types/Teams.astro` | One answer line per team, keyed off `bookId`. Each conference fills half the page, with each division as a boxed card (2×2 for NFL, three across for NBA). Team data comes from `teamsData.ts`. |
 | `page-types/TextContent.astro` | Renders `text`/`custom` page HTML content (`set:html`). |
 | `page-types/TableOfContents.astro` | Renders the `toc` page from `tocBuilder.ts` entries. |
 | `page-types/TitlePage.astro` / `CopyrightPage.astro` / `AboutPage.astro` | Front/back matter, rendered from `bookMetadata.ts`. |

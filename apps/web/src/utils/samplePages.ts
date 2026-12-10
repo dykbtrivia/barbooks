@@ -32,6 +32,9 @@ export interface SamplePage {
   /** Page number the sample renders as — drives the header counter, the
    *  footer page number, and which margin side the page number sits on. */
   pageNum: number;
+  /** Book the sample renders against (drives bookId-keyed renderers like
+   *  Teams). Defaults to 'nfl'. */
+  bookId?: string;
   config: PageConfiguration;
 }
 
@@ -158,6 +161,22 @@ export const samplePages: SamplePage[] = [
       category: 'Teams',
       difficulty: 'Hard',
       answerKeyUrl: 'https://dykbtrivia.com/answers/nfl/11',
+    },
+  },
+  {
+    id: 'teams-nba',
+    type: 'teams',
+    label: 'Teams (NBA)',
+    note: 'All 30 NBA teams — three division cards across, so the narrowest cards and longest team names.',
+    pageNum: 11,
+    bookId: 'nba',
+    config: {
+      type: 'teams',
+      title: "Name Each Team's All-Time Scoring Leader",
+      description: 'One name per team. Partial credit is a myth.',
+      category: 'Teams',
+      difficulty: 'Hard',
+      answerKeyUrl: 'https://dykbtrivia.com/answers/nba/11',
     },
   },
   {
